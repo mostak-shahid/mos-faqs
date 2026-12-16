@@ -1,0 +1,88 @@
+.mos-faqs-navbar.mos-faqs-horizontal-navbar .nav-link {
+  display: flex;
+  align-items: center;
+}
+.mos-faqs-navbar.mos-faqs-horizontal-navbar .multi-level-dropdown {
+  position: relative;
+}
+.mos-faqs-navbar.mos-faqs-horizontal-navbar .dropdown-submenu .dropdown-toggle::after {
+  float: right;
+  margin-top: 10px;
+}
+.mos-faqs-navbar.mos-faqs-horizontal-navbar .header-icon-menu button {
+  padding: 0 !important;
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+}
+.mos-faqs-navbar.mos-faqs-horizontal-navbar .header-icon-menu button svg {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+}
+.mos-faqs-navbar.mos-faqs-horizontal-navbar {
+  /* =====================================
+             Desktop
+          ===================================== */
+}
+@media (min-width: 992px) {
+  .mos-faqs-navbar.mos-faqs-horizontal-navbar .dropdown-submenu > .dropdown-menu {
+    position: absolute;
+    top: 0;
+    left: 100%;
+    margin-top: -1px;
+  }
+}
+.mos-faqs-navbar.mos-faqs-horizontal-navbar {
+  /* =====================================
+             Mobile / Tablet
+          ===================================== */
+}
+@media (max-width: 991px) {
+  .mos-faqs-navbar.mos-faqs-horizontal-navbar .dropdown-submenu > .dropdown-menu {
+    position: static !important;
+    transform: none !important;
+    margin-left: 15px;
+    border: none;
+    background: rgba(255, 255, 255, 0.03);
+  }
+  .mos-faqs-navbar.mos-faqs-horizontal-navbar .dropdown-menu {
+    width: 100%;
+  }
+}
+.mos-faqs-navbar.mos-faqs-vertical-navbar .vertical-menu-parent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+.mos-faqs-navbar a:focus {
+  box-shadow: none;
+  border-radius: 0;
+}
+.mos-faqs-navbar .dropdown-menu[data-bs-popper] {
+  margin-top: 0;
+  margin-left: 0;
+  padding: 0;
+}
+.mos-faqs-navbar .dropdown-menu .dropdown-item,
+.mos-faqs-navbar .dropdown-menu .dropdown-toggle {
+  padding: 0.5rem;
+}
+.mos-faqs-navbar .current,
+.mos-faqs-navbar .active {
+  background-color: var(--wp-active-color);
+  color: #fff !important;
+}
+.mos-faqs-navbar .nav-link .nav-icon {
+  display: inline-block;
+  margin-right: 5px;
+}
+.mos-faqs-navbar .nav-link.current .mos-faqs-navbar .nav-link.active {
+  background-color: var(--wp-active-color);
+  color: #fff !important;
+}
+.mos-faqs-navbar .wp-has-current-submenu > .dropdown > .nav-link, .mos-faqs-navbar .wp-has-current-submenu > .dropdown-submenu > .nav-link {
+  background-color: var(--wp-active-color);
+  color: #fff !important;
+}/*# sourceMappingURL=Menu.css.map */

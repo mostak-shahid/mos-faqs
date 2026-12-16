@@ -1,0 +1,8 @@
+{
+  "name": "Mos FAQs",
+  "description": "A simple FAQ plugin that lets you create FAQs, order FAQs, publicize FAQs, etc. It uses custom post types and taxonomies to manage an FAQ section for your site.",
+  "version": "1.0.0",
+  "author": "Md. Mostak Shahid",
+  "authorURI": "https://mostak-shahid.github.io/",
+  "pluginURI": "https://mostak-shahid.github.io/mos-faqs/"
+}

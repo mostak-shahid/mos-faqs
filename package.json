@@ -1,0 +1,40 @@
+{
+  "name": "mos-faqs",
+  "version": "1.0.0",
+  "description": "A simple FAQ plugin that lets you create FAQs, order FAQs, publicize FAQs, etc. It uses custom post types and taxonomies to manage an FAQ section for your site.",
+  "author": "Md. Mostak Shahid",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "format": "wp-scripts format",
+    "lint:css": "wp-scripts lint-style",
+    "lint:js": "wp-scripts lint-js",
+    "plugin-zip": "wp-scripts plugin-zip",
+    "packages-update": "wp-scripts packages-update",
+    "makepot": "wp i18n make-pot . languages/mos-faqs.pot --skip-js --exclude=src,vendor,node_modules --merge=languages/js.pot",
+    "postinstall": "composer install"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^33.0.0",
+    "css-loader": "^7.1.2",
+    "file-loader": "^6.2.0",
+    "sass": "^1.84.0",
+    "sass-loader": "^16.0.4",
+    "style-loader": "^4.0.0"
+  },
+  "dependencies": {
+    "@visactor/react-vchart": "^2.1.1",
+    "bootstrap": "^5.3.8",
+    "react-bootstrap": "^2.10.10",
+    "react-data-table-component": "^8.3.0",
+    "react-dnd": "^16.0.1",
+    "react-dnd-html5-backend": "^16.0.1",
+    "react-icons": "^5.7.0",
+    "react-router-dom": "^7.15.1"
+  },
+  "overrides": {
+    "uncontrollable": "7.2.1"
+  },
+  "allowScripts": {}
+}

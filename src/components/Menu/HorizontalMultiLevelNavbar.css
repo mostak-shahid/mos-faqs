@@ -1,0 +1,37 @@
+.mos-faqs-navbar .multi-level-dropdown {
+  position: relative;
+}
+.mos-faqs-navbar .dropdown-submenu .dropdown-toggle::after {
+  float: right;
+  margin-top: 10px;
+}
+.mos-faqs-navbar {
+  /* =====================================
+     Desktop
+  ===================================== */
+}
+@media (min-width: 992px) {
+  .mos-faqs-navbar .dropdown-submenu > .dropdown-menu {
+    position: absolute;
+    top: 0;
+    left: 100%;
+    margin-top: -1px;
+  }
+}
+.mos-faqs-navbar {
+  /* =====================================
+     Mobile / Tablet
+  ===================================== */
+}
+@media (max-width: 991px) {
+  .mos-faqs-navbar .dropdown-submenu > .dropdown-menu {
+    position: static !important;
+    transform: none !important;
+    margin-left: 15px;
+    border: none;
+    background: rgba(255, 255, 255, 0.03);
+  }
+  .mos-faqs-navbar .dropdown-menu {
+    width: 100%;
+  }
+}/*# sourceMappingURL=HorizontalMultiLevelNavbar.css.map */
